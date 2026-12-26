@@ -119,6 +119,7 @@ No real database connection is required.
 - [Part 17](https://shrek696.github.io/DuckExplains-17/): clients, servers,
   HTTP, requests, responses and status codes
 - [Part 19](https://shrek696.github.io/DuckExplains-19/): how the internet works
+- [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity, assets, threats, vulnerabilities and risk
 
 ---
 
