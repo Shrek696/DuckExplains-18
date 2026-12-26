@@ -122,6 +122,7 @@ No real database connection is required.
 - [Part 20](https://shrek696.github.io/DuckExplains-20/): how operating systems work
 - [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity, assets, threats, vulnerabilities and risk
 - [Part 22](https://shrek696.github.io/DuckExplains-22/): malware, viruses, Trojans, ransomware and spyware
+- [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
 
 ---
 
