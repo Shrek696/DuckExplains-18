@@ -123,6 +123,7 @@ No real database connection is required.
 - [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity, assets, threats, vulnerabilities and risk
 - [Part 22](https://shrek696.github.io/DuckExplains-22/): malware, viruses, Trojans, ransomware and spyware
 - [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
+- [Part 24](https://shrek696.github.io/DuckExplains-24/): how encryption works
 
 ---
 
